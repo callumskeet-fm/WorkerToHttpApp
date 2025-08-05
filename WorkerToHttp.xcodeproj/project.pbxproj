@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2E2D39FB2E3A2C06003E0819 /* Vapor in Frameworks */ = {isa = PBXBuildFile; productRef = 2E2D39FA2E3A2C06003E0819 /* Vapor */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		2E2D39EB2E3A2BD1003E0819 /* WorkerToHttp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WorkerToHttp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2E2D39FD2E3A2E01003E0819 /* Exceptions for "WorkerToHttp" folder in "WorkerToHttp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2E2D39EA2E3A2BD1003E0819 /* WorkerToHttp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		2E2D39ED2E3A2BD1003E0819 /* WorkerToHttp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2E2D39FD2E3A2E01003E0819 /* Exceptions for "WorkerToHttp" folder in "WorkerToHttp" target */,
+			);
 			path = WorkerToHttp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2E2D39FB2E3A2C06003E0819 /* Vapor in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +83,7 @@
 			);
 			name = WorkerToHttp;
 			packageProductDependencies = (
+				2E2D39FA2E3A2C06003E0819 /* Vapor */,
 			);
 			productName = WorkerToHttp;
 			productReference = 2E2D39EB2E3A2BD1003E0819 /* WorkerToHttp.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = 2E2D39E22E3A2BD1003E0819;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2E2D39F92E3A2C06003E0819 /* XCRemoteSwiftPackageReference "vapor" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2E2D39EC2E3A2BD1003E0819 /* Products */;
 			projectDirPath = "";
@@ -256,6 +278,7 @@
 				DEVELOPMENT_TEAM = 9HGUX7X8AP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorkerToHttp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +311,7 @@
 				DEVELOPMENT_TEAM = 9HGUX7X8AP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WorkerToHttp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -332,6 +356,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2E2D39F92E3A2C06003E0819 /* XCRemoteSwiftPackageReference "vapor" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/vapor/vapor.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.115.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2E2D39FA2E3A2C06003E0819 /* Vapor */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2E2D39F92E3A2C06003E0819 /* XCRemoteSwiftPackageReference "vapor" */;
+			productName = Vapor;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2E2D39E32E3A2BD1003E0819 /* Project object */;
 }
